@@ -1,0 +1,8 @@
+2026-07-23 19:27:15,540 [INFO] Sending Order: Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.002, Price=None
+2026-07-23 19:27:16,147 [ERROR] API Error: APIError(code=-2014): API-key format invalid.
+2026-07-23 19:28:42,934 [INFO] Sending Order: Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.002, Price=None
+2026-07-23 19:28:43,844 [ERROR] API Error: APIError(code=-2014): API-key format invalid.
+2026-07-23 19:32:16,583 [INFO] Sending Order: Symbol=BTCUSDT, Side=BUY, Type=MARKET, Qty=0.002, Price=None
+2026-07-23 19:32:17,486 [INFO] Order Executed: ID=23555302123, Status=NEW
+2026-07-23 19:32:34,950 [INFO] Sending Order: Symbol=BTCUSDT, Side=SELL, Type=LIMIT, Qty=0.002, Price=100000.0
+2026-07-23 19:32:35,506 [INFO] Order Executed: ID=23555339230, Status=NEW
